@@ -31,3 +31,7 @@
     sudo apt install -y couchdb
 
     curl http://127.0.0.1:5984/
+
+### Datos a CouchDB:
+
+    curl -d @datos.json -H "Content-type: application/json" -X POST http://127.0.0.1:5984/demo01/_bulk_docs
