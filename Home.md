@@ -18,16 +18,16 @@
 
 ###Comandos couchDB:
 
-sudo apt update && sudo apt upgrade -y
+    sudo apt update && sudo apt upgrade -y
 
-sudo apt install -y curl apt-transport-https gnupg
+    sudo apt install -y curl apt-transport-https gnupg
 
-curl https://couchdb.apache.org/repo/keys.asc | gpg --dearmor | sudo tee /usr/share/keyrings/couchdb-archive-keyring.gpg >/dev/null 2>&1
+    curl https://couchdb.apache.org/repo/keys.asc | gpg --dearmor | sudo tee /usr/share/keyrings/couchdb-archive-keyring.gpg >/dev/null 2>&1
 
-echo "deb [signed-by=/usr/share/keyrings/couchdb-archive-keyring.gpg] https://apache.jfrog.io/artifactory/couchdb-deb/ jammy main" | sudo tee /etc/apt/sources.list.d/couchdb.list >/dev/null
+    echo "deb [signed-by=/usr/share/keyrings/couchdb-archive-keyring.gpg] https://apache.jfrog.io/artifactory/couchdb-deb/ jammy main" | sudo tee /etc/apt/sources.list.d/couchdb.list >/dev/null
 
-sudo apt update
+    sudo apt update
 
-sudo apt install -y couchdb
+    sudo apt install -y couchdb
 
-curl http://127.0.0.1:5984/
+    curl http://127.0.0.1:5984/
