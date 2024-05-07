@@ -1,4 +1,4 @@
-### Comandos DOCKER: 
+### Comandos instalación DOCKER: 
 
     sudo apt update
 
@@ -16,7 +16,7 @@
     
     docker-compose stop
 
-### Comandos couchDB:
+### Comandos instalación CouchDB:
 
     sudo apt update && sudo apt upgrade -y
 
@@ -36,6 +36,12 @@
 
     curl -d @datos.json -H "Content-type: application/json" -X POST http://127.0.0.1:5984/demo01/_bulk_docs
 
-### Entrar a CouchDB:
+### Entrar a CouchDB desde el navegador:
 
     http://127.0.0.1:5984/_utils
+
+### Comandos CoachDB del sistema operativo:
+
+    sudo service couchdb start
+
+    sudo service couchdb stop
